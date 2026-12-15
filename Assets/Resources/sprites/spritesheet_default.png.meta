@@ -294,6 +294,182 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: NGR_body
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 843
+        width: 132
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a79da11a24451540ae60b513d5e3e27
+      internalID: 999077872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGR_head
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1093
+        width: 140
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5414076, y: 0.18800354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8bb0b8a6184484baebe8e55d6e4d1d
+      internalID: -556600720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGR_arm
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 822
+        width: 57
+        height: 159
+      alignment: 9
+      pivot: {x: 0.28519908, y: 0.8901586}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abb8ed162d2a064ea07d2f4d5fae46b
+      internalID: 1041761392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGR_mouth
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 524
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63958270e3e46694eb17702b56020b43
+      internalID: -1807462077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGR_leg
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 69
+        width: 72
+        height: 167
+      alignment: 9
+      pivot: {x: 0.3633694, y: 0.84607375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a65555c70939d546a59c5211711d7f3
+      internalID: -1339494817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGR_chiks
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1289
+        width: 190
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5203406, y: 0.42918068}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b79e1848bdeab4391397d8a2a8b374
+      internalID: -867185225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tears
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1286
+        width: 142
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f4f2e0a8f51cf64eb44bf0176f87170
+      internalID: -194597471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGR_eye
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 5
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1539c9df0e561641b75dec01ff79184
+      internalID: -678977255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -308,6 +484,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      NGR_arm: 1041761392
+      NGR_body: 999077872
+      NGR_chiks: -867185225
+      NGR_eye: -678977255
+      NGR_head: -556600720
+      NGR_leg: -1339494817
+      NGR_mouth: -1807462077
       arm_l: -981776603
       arm_r: 635178580
       arms: -1740274217
@@ -324,6 +507,7 @@ TextureImporter:
       legs: -173497374
       mouth: -1601963618
       nose: 821436580
+      tears: -194597471
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
