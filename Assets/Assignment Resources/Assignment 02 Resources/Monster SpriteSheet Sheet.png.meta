@@ -325,7 +325,7 @@ TextureImporter:
         width: 129
         height: 252
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -334,6 +334,72 @@ TextureImporter:
       bones: []
       spriteID: f0563390871e47b4a90fbf1b25359fa2
       internalID: 618651763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: details outline
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 844
+        width: 129
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cc20e09ce3f66e45ba43fe2513a7259
+      internalID: -471799911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leg outline
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 983
+        width: 55
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd0cd8de1e945e42bf53164108c1162
+      internalID: 1540166358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arm outline
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 822
+        width: 49
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0bc810d954ae434795b6529e6cee0bd
+      internalID: -1107834934
       vertices: []
       indices: 
       edges: []
@@ -353,12 +419,15 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       arm: -1973762239
+      arm outline: -1107834934
       body: 52347886
       closed eye: 196786377
       details: 618651763
+      details outline: -471799911
       eyeball: 1511444877
       eyeball2: 502064885
       leg: -868229781
+      leg outline: 1540166358
       lineart: -393608414
       nose: -1453824604
       open mouth: 497736826
