@@ -43,7 +43,11 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
+<<<<<<< Updated upstream:Assets/Scenes/Lesson 3/backgroundCastles.png.meta
   spriteMode: 1
+=======
+  spriteMode: 2
+>>>>>>> Stashed changes:Assets/Assignment Resources/Assignment 02 Resources/Monster SpriteSheet Sheet.png.meta
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -95,12 +99,236 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 413
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5824b38d558d54ca72718b842cf5b8
+      internalID: -1696023784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 1003
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4ca86251747684287d994d0e43b292
+      internalID: -1224032058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 871
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c910a2cc9414401408bf3433c6446ba7
+      internalID: 344493825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 644
+        width: 55
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f91567bd62cee64c8aef3a9752b2515
+      internalID: 1270310386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 22
+        width: 165
+        height: 163
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef0d9f93748b884eaf7de50c9392322
+      internalID: 921548754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 40
+        width: 132
+        height: 250
+      alignment: 9
+      pivot: {x: 0.5075018, y: 0.0009751129}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b384a0463cdf608468f2becf423209fe
+      internalID: 1274994342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 951
+        width: 66
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 1}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f36af750a1f2c418f0b9cce23d54c1
+      internalID: -1149539246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 300
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20f33b42b0359a4ba74f870c5898a9e
+      internalID: 466675617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 161
+        width: 100
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8970b835cdf8c92448c6603719e94abf
+      internalID: 444172276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster SpriteSheet Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1230
+        width: 132
+        height: 250
+      alignment: 9
+      pivot: {x: 0.4997753, y: -0.0023378907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ecd116e74c34314fa51bc6baadbad53
+      internalID: -332344714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< Updated upstream:Assets/Scenes/Lesson 3/backgroundCastles.png.meta
     spriteID: 5e97eb03825dee720800000000000000
+=======
+    spriteID: 63e77ecdc1ddf674db7353c60095f53d
+>>>>>>> Stashed changes:Assets/Assignment Resources/Assignment 02 Resources/Monster SpriteSheet Sheet.png.meta
     internalID: 0
     vertices: []
     indices: 
@@ -108,8 +336,57 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
-    nameFileIdTable: {}
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Monster SpriteSheet Sheet_0: -332344714
+      Monster SpriteSheet Sheet_1: 270579680
+      Monster SpriteSheet Sheet_10: -1882397478
+      Monster SpriteSheet Sheet_11: 1619543607
+      Monster SpriteSheet Sheet_12: 321318467
+      Monster SpriteSheet Sheet_13: 918606271
+      Monster SpriteSheet Sheet_14: 370816743
+      Monster SpriteSheet Sheet_15: 850350596
+      Monster SpriteSheet Sheet_16: -735965800
+      Monster SpriteSheet Sheet_17: -1696023784
+      Monster SpriteSheet Sheet_18: 466675617
+      Monster SpriteSheet Sheet_19: 444172276
+      Monster SpriteSheet Sheet_2: 151160421
+      Monster SpriteSheet Sheet_20: 273684898
+      Monster SpriteSheet Sheet_21: -639085681
+      Monster SpriteSheet Sheet_22: 1747389527
+      Monster SpriteSheet Sheet_23: -1798024219
+      Monster SpriteSheet Sheet_24: -1224032058
+      Monster SpriteSheet Sheet_25: 1999180884
+      Monster SpriteSheet Sheet_26: 135760395
+      Monster SpriteSheet Sheet_27: 344493825
+      Monster SpriteSheet Sheet_28: 1187932523
+      Monster SpriteSheet Sheet_29: 1801202765
+      Monster SpriteSheet Sheet_3: 921548754
+      Monster SpriteSheet Sheet_30: -2115995507
+      Monster SpriteSheet Sheet_31: 978943421
+      Monster SpriteSheet Sheet_32: -1484072176
+      Monster SpriteSheet Sheet_33: 2004555460
+      Monster SpriteSheet Sheet_34: -1902055928
+      Monster SpriteSheet Sheet_35: -1798109889
+      Monster SpriteSheet Sheet_36: 1270310386
+      Monster SpriteSheet Sheet_37: 534604843
+      Monster SpriteSheet Sheet_38: 758621111
+      Monster SpriteSheet Sheet_39: 313594503
+      Monster SpriteSheet Sheet_4: 468683829
+      Monster SpriteSheet Sheet_40: -1459856701
+      Monster SpriteSheet Sheet_41: -1934825237
+      Monster SpriteSheet Sheet_42: 1329540123
+      Monster SpriteSheet Sheet_43: 91446251
+      Monster SpriteSheet Sheet_44: 1204077885
+      Monster SpriteSheet Sheet_45: 318831037
+      Monster SpriteSheet Sheet_46: 210411218
+      Monster SpriteSheet Sheet_5: 1274994342
+      Monster SpriteSheet Sheet_6: -1402711356
+      Monster SpriteSheet Sheet_7: 438686270
+      Monster SpriteSheet Sheet_8: -1149539246
+      Monster SpriteSheet Sheet_9: 2070763773
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

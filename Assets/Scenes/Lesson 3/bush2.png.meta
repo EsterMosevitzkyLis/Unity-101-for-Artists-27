@@ -43,7 +43,11 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
+<<<<<<< Updated upstream:Assets/Scenes/Lesson 3/bush2.png.meta
   spriteMode: 1
+=======
+  spriteMode: 2
+>>>>>>> Stashed changes:Assets/Assignment Resources/Assignment 02 Resources/Emote Spritesheet 02.png.meta
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -95,12 +99,104 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: Emote Spritesheet 02_4
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 163
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706a30c4d5adb4e4d9d071eb5a43ac2a
+      internalID: -205488110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emote Spritesheet 02_16
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 125
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fef704902e4151418b59ce0985aba0e
+      internalID: -1540422258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emote Spritesheet 02_5
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 127
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f131f18876a6e14fa9b5ff4184444a4
+      internalID: 981867801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emote Spritesheet 02_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 162
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea1d46c205193543a83e2842b34aca9
+      internalID: -169150575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< Updated upstream:Assets/Scenes/Lesson 3/bush2.png.meta
     spriteID: 5e97eb03825dee720800000000000000
+=======
+    spriteID: 55acab7a7bc2d634c8a043a2d5504def
+>>>>>>> Stashed changes:Assets/Assignment Resources/Assignment 02 Resources/Emote Spritesheet 02.png.meta
     internalID: 0
     vertices: []
     indices: 
@@ -108,8 +204,62 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
-    nameFileIdTable: {}
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Emote Spritesheet 02_0: -169150575
+      Emote Spritesheet 02_1: 121055068
+      Emote Spritesheet 02_10: -110074381
+      Emote Spritesheet 02_11: 1433354781
+      Emote Spritesheet 02_12: -1304710754
+      Emote Spritesheet 02_13: -1987281479
+      Emote Spritesheet 02_14: 1766347686
+      Emote Spritesheet 02_15: -1019352591
+      Emote Spritesheet 02_16: -1540422258
+      Emote Spritesheet 02_17: -20705344
+      Emote Spritesheet 02_18: 869984202
+      Emote Spritesheet 02_19: 2100752589
+      Emote Spritesheet 02_2: -275111505
+      Emote Spritesheet 02_20: -463964053
+      Emote Spritesheet 02_21: -1992074401
+      Emote Spritesheet 02_22: 1086886879
+      Emote Spritesheet 02_23: 1295712409
+      Emote Spritesheet 02_24: 886668257
+      Emote Spritesheet 02_25: -223198115
+      Emote Spritesheet 02_26: -539111608
+      Emote Spritesheet 02_27: -1319372516
+      Emote Spritesheet 02_28: 2098029852
+      Emote Spritesheet 02_29: -1599789757
+      Emote Spritesheet 02_3: 1056313504
+      Emote Spritesheet 02_30: -1351690561
+      Emote Spritesheet 02_31: 1176998374
+      Emote Spritesheet 02_32: -454190094
+      Emote Spritesheet 02_33: 1160675335
+      Emote Spritesheet 02_34: -2067179760
+      Emote Spritesheet 02_35: 1421142840
+      Emote Spritesheet 02_36: 1475324992
+      Emote Spritesheet 02_37: -1797974828
+      Emote Spritesheet 02_38: 1384664854
+      Emote Spritesheet 02_39: 1901482157
+      Emote Spritesheet 02_4: -205488110
+      Emote Spritesheet 02_40: -1839517504
+      Emote Spritesheet 02_41: -620010336
+      Emote Spritesheet 02_42: 345937507
+      Emote Spritesheet 02_43: 467352088
+      Emote Spritesheet 02_44: 2012115248
+      Emote Spritesheet 02_45: -869821981
+      Emote Spritesheet 02_46: 1778354247
+      Emote Spritesheet 02_47: -2147159023
+      Emote Spritesheet 02_48: 972297163
+      Emote Spritesheet 02_49: 1754236758
+      Emote Spritesheet 02_5: 981867801
+      Emote Spritesheet 02_50: -311667839
+      Emote Spritesheet 02_51: 1234517429
+      Emote Spritesheet 02_6: 1826490024
+      Emote Spritesheet 02_7: 1389224635
+      Emote Spritesheet 02_8: -1315704316
+      Emote Spritesheet 02_9: -845084960
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
