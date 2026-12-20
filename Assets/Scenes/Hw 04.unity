@@ -119,6 +119,98 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &42866867
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 42866869}
+  - component: {fileID: 42866868}
+  m_Layer: 0
+  m_Name: X l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &42866868
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 42866867}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 7
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 619830515, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.33, y: 0.34}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &42866869
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 42866867}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.17846692, y: 0.64081097, z: 0}
+  m_LocalScale: {x: 2.9516, y: 2.9516, z: 2.9516}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 877151991}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &155851003
 GameObject:
   m_ObjectHideFlags: 0
@@ -130,7 +222,7 @@ GameObject:
   - component: {fileID: 155851004}
   - component: {fileID: 155851005}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_5 (1)
+  m_Name: arm l
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -145,7 +237,7 @@ Transform:
   m_GameObject: {fileID: 155851003}
   serializedVersion: 2
   m_LocalRotation: {x: 0.20856905, y: 0.97411644, z: -0.018247431, w: -0.08522418}
-  m_LocalPosition: {x: -0.90019363, y: -0.587406, z: -0.024294617}
+  m_LocalPosition: {x: -0.63580173, y: -0.12688355, z: -0.07129462}
   m_LocalScale: {x: 0.8098206, y: 0.80982053, z: 0.80982053}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -198,7 +290,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1233255993, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -314,7 +406,7 @@ GameObject:
   - component: {fileID: 169055525}
   - component: {fileID: 169055526}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_5
+  m_Name: arm r
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -329,7 +421,7 @@ Transform:
   m_GameObject: {fileID: 169055524}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.17900665, w: 0.98384786}
-  m_LocalPosition: {x: 0.8976081, y: -0.5145224, z: 0}
+  m_LocalPosition: {x: 0.623, y: -0.144, z: -0.047}
   m_LocalScale: {x: 0.80982065, y: 0.80982065, z: 0.8098206}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -382,7 +474,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 6
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1233255993, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -462,7 +554,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: e117c81689665cf448b6f8f0fa4ccd8b, type: 3}
-  m_Color: {r: 1, g: 0.96008146, b: 0.7075472, a: 1}
+  m_Color: {r: 0.8867924, g: 0.85132074, b: 0.62075466, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -641,7 +733,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!95 &807410129
 Animator:
   serializedVersion: 7
@@ -739,6 +831,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &877151990
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 877151991}
+  m_Layer: 0
+  m_Name: face 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &877151991
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 877151990}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.2438801, y: 0.047726944, z: 0}
+  m_LocalScale: {x: 0.40879694, y: 0.40879694, z: 0.40879694}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 42866869}
+  - {fileID: 931203743}
+  - {fileID: 1430945476}
+  m_Father: {fileID: 1282481557}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &894592868
 GameObject:
   m_ObjectHideFlags: 0
@@ -750,7 +876,7 @@ GameObject:
   - component: {fileID: 894592869}
   - component: {fileID: 894592870}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_0
+  m_Name: eye l
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -818,7 +944,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1737969491, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -865,6 +991,98 @@ Transform:
   - {fileID: 1329657578}
   m_Father: {fileID: 1282481557}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &931203741
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 931203743}
+  - component: {fileID: 931203742}
+  m_Layer: 0
+  m_Name: X r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &931203742
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 931203741}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 7
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 619830515, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.33, y: 0.34}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &931203743
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 931203741}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.4546111, y: 0.66324997, z: 0}
+  m_LocalScale: {x: 2.7819, y: 2.7819, z: 2.7819}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 877151991}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1002055782
 GameObject:
   m_ObjectHideFlags: 0
@@ -876,7 +1094,7 @@ GameObject:
   - component: {fileID: 1002055783}
   - component: {fileID: 1002055784}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_7 (1)
+  m_Name: leg r
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -891,11 +1109,11 @@ Transform:
   m_GameObject: {fileID: 1002055782}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.07882345, w: 0.99688864}
-  m_LocalPosition: {x: -0.1875515, y: -1.3081462, z: -0.20245515}
-  m_LocalScale: {x: 0.8098206, y: 0.8098206, z: 0.8098206}
+  m_LocalPosition: {x: 1.44, y: 5.47, z: -0.5134001}
+  m_LocalScale: {x: 1.9809848, y: 1.9809848, z: 1.980985}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1282481557}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -9.042}
 --- !u!212 &1002055784
 SpriteRenderer:
@@ -944,7 +1162,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1519020028, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1021,7 +1239,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 04d5b0c85e9f5e94d83256ba1af1ff78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1059,8 +1277,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1282481557}
   - component: {fileID: 1282481556}
+  - component: {fileID: 1282481558}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_6
+  m_Name: body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1113,7 +1332,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 8
+  m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1604447948, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1135,20 +1354,40 @@ Transform:
   m_GameObject: {fileID: 1282481555}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.1615963, y: 7.8753533, z: 0}
-  m_LocalScale: {x: 2.5358706, y: 2.5358706, z: 2.5358706}
+  m_LocalPosition: {x: 2.2, y: 8.09, z: 0}
+  m_LocalScale: {x: 2.4462023, y: 2.4462023, z: 2.4462023}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1619027225}
   - {fileID: 169055525}
   - {fileID: 155851004}
-  - {fileID: 1426966131}
-  - {fileID: 1002055783}
   - {fileID: 1500202545}
   - {fileID: 2133092344}
   - {fileID: 924530756}
+  - {fileID: 877151991}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1282481558
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1282481555}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 073ba386f6c01cd489ffb84de421ba3b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1295162273
 GameObject:
   m_ObjectHideFlags: 0
@@ -1165,7 +1404,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &1295162274
 SpriteRenderer:
   serializedVersion: 3
@@ -1252,7 +1491,7 @@ GameObject:
   - component: {fileID: 1329657578}
   - component: {fileID: 1329657579}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_2
+  m_Name: mouth
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1267,7 +1506,7 @@ Transform:
   m_GameObject: {fileID: 1329657577}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.30999994, y: -0.5799999, z: 0}
+  m_LocalPosition: {x: -0.3099999, y: -0.5799999, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1320,7 +1559,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 393598980, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1344,7 +1583,7 @@ GameObject:
   - component: {fileID: 1426966131}
   - component: {fileID: 1426966132}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_7
+  m_Name: leg l
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1359,11 +1598,11 @@ Transform:
   m_GameObject: {fileID: 1426966130}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.35502827, y: -1.2109678, z: 0}
-  m_LocalScale: {x: 0.8098206, y: 0.8098206, z: 0.8098206}
+  m_LocalPosition: {x: 2.8159122, y: 5.716432, z: 0}
+  m_LocalScale: {x: 1.980985, y: 1.980985, z: 1.980985}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1282481557}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1426966132
 SpriteRenderer:
@@ -1412,7 +1651,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1519020028, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1420,6 +1659,98 @@ SpriteRenderer:
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 0.79, y: 1.23}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!1 &1430945475
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1430945476}
+  - component: {fileID: 1430945477}
+  m_Layer: 0
+  m_Name: mouth open
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1430945476
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1430945475}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: 0.045490276, w: 0.99896485}
+  m_LocalPosition: {x: 0.68657994, y: -0.51674986, z: 0}
+  m_LocalScale: {x: 1.7212001, y: 1.7212001, z: 1.7212}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 877151991}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 5.215}
+--- !u!212 &1430945477
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1430945475}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 7
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 275936380, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.74, y: 0.42}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1489,7 +1820,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 88e79163ed8773e41a890232433f502e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1528,7 +1859,7 @@ GameObject:
   - component: {fileID: 1500202545}
   - component: {fileID: 1500202546}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_8
+  m_Name: ear l
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1543,7 +1874,7 @@ Transform:
   m_GameObject: {fileID: 1500202544}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.42261827, w: 0.9063079}
-  m_LocalPosition: {x: -0.8273097, y: 0.83787805, z: 0}
+  m_LocalPosition: {x: -0.542, y: 0.661, z: 0}
   m_LocalScale: {x: 0.46624613, y: 0.46624613, z: 0.4662461}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1596,7 +1927,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 341251246, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1673,7 +2004,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 3d9af7c0f18b9fd4f879bd7fa789d925, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1700,37 +2031,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1787362621}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1619027224
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1619027225}
-  m_Layer: 0
-  m_Name: GameObject
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1619027225
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1619027224}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1282481557}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1619527985
 GameObject:
@@ -1796,7 +2096,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 3223f48a4a552b64194c8530d1a5e2eb, type: 3}
   m_Color: {r: 1, g: 0.92156863, b: 0.015686275, a: 0.5529412}
@@ -1888,7 +2188,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 04d5b0c85e9f5e94d83256ba1af1ff78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1947,12 +2247,12 @@ Transform:
   m_Children:
   - {fileID: 427325893}
   - {fileID: 168660503}
-  - {fileID: 1920182331}
+  - {fileID: 1619527987}
   - {fileID: 1171850153}
   - {fileID: 1698189234}
   - {fileID: 1517571662}
+  - {fileID: 1920182331}
   - {fileID: 1487791645}
-  - {fileID: 1619527987}
   - {fileID: 1987653981}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1967,7 +2267,7 @@ GameObject:
   - component: {fileID: 1920182331}
   - component: {fileID: 1920182330}
   m_Layer: 0
-  m_Name: bush1
+  m_Name: front bush
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2059,7 +2359,7 @@ GameObject:
   - component: {fileID: 1942109742}
   - component: {fileID: 1942109743}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_1
+  m_Name: eye r
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2127,7 +2427,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 672636672, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2243,7 +2543,7 @@ GameObject:
   - component: {fileID: 2133092344}
   - component: {fileID: 2133092345}
   m_Layer: 0
-  m_Name: Monster SpriteSheet Sheet_8 (1)
+  m_Name: ear r
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2258,7 +2558,7 @@ Transform:
   m_GameObject: {fileID: 2133092343}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.20955135, w: 0.9777977}
-  m_LocalPosition: {x: 0.43601045, y: 1.05653, z: 0}
+  m_LocalPosition: {x: 0.327, y: 0.813, z: 0}
   m_LocalScale: {x: 0.477697, y: 0.477697, z: 0.47769696}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2311,7 +2611,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 7
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 341251246, guid: fc82670da3138ea44af30d91043e32d2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2333,3 +2633,5 @@ SceneRoots:
   - {fileID: 807410131}
   - {fileID: 1295162275}
   - {fileID: 1282481557}
+  - {fileID: 1426966131}
+  - {fileID: 1002055783}
