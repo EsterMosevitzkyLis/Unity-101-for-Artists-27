@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class UI_Manager : MonoBehaviour
+public class GameStateManager : MonoBehaviour
 {
     public void StopTime()
     {
@@ -11,4 +11,10 @@ public class UI_Manager : MonoBehaviour
     {
         Time.timeScale = 1f;
     }
+    
+    public void ToggleMute(bool isMuted)
+    {
+        AudioListener.volume = isMuted ? 0f : 1f;
+    }
+    
 }
