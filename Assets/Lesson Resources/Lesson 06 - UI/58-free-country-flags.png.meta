@@ -6,7 +6,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -37,13 +37,13 @@ TextureImporter:
     filterMode: 1
     aniso: 1
     mipBias: 0
-    wrapU: 0
-    wrapV: 0
+    wrapU: 1
+    wrapV: 1
     wrapW: 0
-  nPOTScale: 1
+  nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 0
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -52,9 +52,9 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationDetail: -1
-  textureType: 0
+  textureType: 8
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -121,12 +121,1354 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: 58-free-country-flags_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a3fd6a7bbfb334e83da9079e97ff52
+      internalID: -850844256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5002ff847fb324047b8f6111ca0df1d8
+      internalID: -378701735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 376
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f7e41c98dc3c046aa603f030f88291
+      internalID: 2095848683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80209270493c74540a16bb2065bec9a5
+      internalID: -858563030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_4
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 846dcec73d79c0b4ca37fee1affd6596
+      internalID: -1647887475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_5
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27d93cac3e69374eb34cecb25bdc047
+      internalID: -952002690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_6
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ca787da6cac8146b8214c0fadea79b
+      internalID: 611710284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_7
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 375
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a784b1afb0075246b6d461ca5faa088
+      internalID: -172402571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_8
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 375
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f46609f62e25ed64ab97980e881eb7d5
+      internalID: 1214098403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_9
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 375
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385c32f9cebca2b43aec73d8a6474e08
+      internalID: 1322758678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_10
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f245f4cd961a8384e8e2905b2efb101a
+      internalID: -772740610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_11
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7daa8e96455e0444ba4d68147c880dc5
+      internalID: -1928660737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_12
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a878c505467c4e644808672f5327e305
+      internalID: -958496361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_13
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6542c0bc403857a42b041ebc2346ef37
+      internalID: -635269486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_14
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 326
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26bf2e303670dd245a07df5aab8bc3c2
+      internalID: -1276889638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_15
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d063810ce8fefd34b924b18c31a4406b
+      internalID: 1085101043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_16
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f618acc41f925b4dbaf4a597898ed19
+      internalID: 421404359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_17
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 309
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0512e90931b0bc04e826bce2cf9da9c9
+      internalID: 459158121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_18
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 309
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac086cec693702e49903a5a5e917e8b9
+      internalID: -1311738969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_19
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 309
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c0690068689de45abd3ce74f7981df
+      internalID: -82360707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_20
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 309
+        width: 43
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492cc5c8a87b8d44fab03641aac15b2a
+      internalID: -690210705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_21
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 927e23c6e43b62847914e6c409a7f07c
+      internalID: 739851256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3c18c4b07e68ca4f8f90a1234ba4d66
+      internalID: -196904929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_23
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d68f64887e562ad41bdef56f5498d3b0
+      internalID: 1535312830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_24
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4956aaf298c9c841995693d980b8625
+      internalID: 1647474901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_25
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f48bfaf3d16a7a344a0286af2601b34f
+      internalID: 2124755032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_26
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1cf8ff4e8dcf804b83ffb5050c230e1
+      internalID: 75202053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_27
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0e19dfbfa231149a1b5e0c75d90775
+      internalID: -1279717272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_28
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4190857378f52349a7e46628a77bb74
+      internalID: 903178057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ec28f063f837c4cb281030eabdb6ca
+      internalID: -651780614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_30
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 242
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff24c3f6a3d03574bbb800ef40faa97c
+      internalID: -1159313102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e20b7e63229dc2438babc9fadcd7b36
+      internalID: 175352101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_32
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fedc87c5b48f574a81e8ff2dedcd88c
+      internalID: -1853692975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_33
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28ba7d9cc0d7be3479f767869bd443a6
+      internalID: 415049292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_34
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1f7181d8bc846b4f92dced084209723
+      internalID: 1043592802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_35
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dbd09ffece832949b908daa8c4143d2
+      internalID: -1614650239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_36
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f00b6920a416a2b40ac27b9cb0140213
+      internalID: -447975462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_37
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaefe89dc655cc743857656b1b4394bd
+      internalID: -890798068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_38
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac82eff7f61da5848b37012b96998c77
+      internalID: -705182636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_39
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b5f59a6927d9e249b536d7e58d6704f
+      internalID: -1732469340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_40
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 176
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315d24e30a3f1cb42864387a07ebb5fc
+      internalID: 1908299557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_41
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecb88565d7372e4d9a58f3e49522026
+      internalID: 1221318258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_42
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 109
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa506cbe6ddbd854995c46145625a55f
+      internalID: 1177583725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_43
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f24b29ce9cb10e40b2175f6318c7da0
+      internalID: 544839506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_44
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f67865c8a8f666346b1be60260d91a99
+      internalID: -92015935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_45
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc3e99d3051dfa4facef2de1d451e78
+      internalID: 1836179246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_46
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 109
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ca8a4627cb1ab478d85d743dbdf312
+      internalID: -1362153251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_47
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78917c5c1bbd3a746b641d821c3dc558
+      internalID: -53002107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_48
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9efab69d2236abb498176b3af12eac40
+      internalID: -1571453179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_49
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f98827de93228641b95854fe0f9ecde
+      internalID: 1882803625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_50
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 109
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9690f04ce8f6c764c85c5a76696a42ef
+      internalID: 551282017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_51
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ecc6880139fe747be80ac8b7444931
+      internalID: 464277341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_52
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f613e29975039cb41bb232c9edc941e8
+      internalID: -877779441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_53
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff0351e864df8c542bde98bffd4fc788
+      internalID: 1582350584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_54
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 43
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2344e342a6364fe42bd143b542dea154
+      internalID: -980565874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_55
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c5836c09086f74f8a8225ca154b0aa
+      internalID: 1675163630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_56
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bc50e359d6a2bd448f19dcf1ab2a275
+      internalID: 1108892726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_57
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5bfe9bf7c27afe4dbec0579d4d86ca7
+      internalID: -1841770420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_58
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7faaae71024484ebd967d378fb266d
+      internalID: 1516905559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_59
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 42
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f19a138ddaa1b14f877942ed6ceeed5
+      internalID: -1459970618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 58-free-country-flags_60
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 42
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e4e7167f5fe75848a18122e2dee6b1c
+      internalID: 256141069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 928256966954a6a47a6e6cfa36be0a9c
     internalID: 0
     vertices: []
     indices: 
@@ -134,8 +1476,78 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
-    nameFileIdTable: {}
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      58-free-country-flags_0: -850844256
+      58-free-country-flags_1: -378701735
+      58-free-country-flags_10: -772740610
+      58-free-country-flags_11: -1928660737
+      58-free-country-flags_12: -958496361
+      58-free-country-flags_13: -635269486
+      58-free-country-flags_14: -1276889638
+      58-free-country-flags_15: 1085101043
+      58-free-country-flags_16: 421404359
+      58-free-country-flags_17: 459158121
+      58-free-country-flags_18: -1311738969
+      58-free-country-flags_19: -82360707
+      58-free-country-flags_2: 2095848683
+      58-free-country-flags_20: -690210705
+      58-free-country-flags_21: 739851256
+      58-free-country-flags_22: -196904929
+      58-free-country-flags_23: 1535312830
+      58-free-country-flags_24: 1647474901
+      58-free-country-flags_25: 2124755032
+      58-free-country-flags_26: 75202053
+      58-free-country-flags_27: -1279717272
+      58-free-country-flags_28: 903178057
+      58-free-country-flags_29: -651780614
+      58-free-country-flags_3: -858563030
+      58-free-country-flags_30: -1159313102
+      58-free-country-flags_31: 175352101
+      58-free-country-flags_32: -1853692975
+      58-free-country-flags_33: 415049292
+      58-free-country-flags_34: 1043592802
+      58-free-country-flags_35: -1614650239
+      58-free-country-flags_36: -447975462
+      58-free-country-flags_37: -890798068
+      58-free-country-flags_38: -705182636
+      58-free-country-flags_39: -1732469340
+      58-free-country-flags_4: -1647887475
+      58-free-country-flags_40: 1908299557
+      58-free-country-flags_41: 1221318258
+      58-free-country-flags_42: 1177583725
+      58-free-country-flags_43: 544839506
+      58-free-country-flags_44: -92015935
+      58-free-country-flags_45: 1836179246
+      58-free-country-flags_46: -1362153251
+      58-free-country-flags_47: -53002107
+      58-free-country-flags_48: -1571453179
+      58-free-country-flags_49: 1882803625
+      58-free-country-flags_5: -952002690
+      58-free-country-flags_50: 551282017
+      58-free-country-flags_51: 464277341
+      58-free-country-flags_52: -877779441
+      58-free-country-flags_53: 1582350584
+      58-free-country-flags_54: -980565874
+      58-free-country-flags_55: 1675163630
+      58-free-country-flags_56: 1108892726
+      58-free-country-flags_57: -1841770420
+      58-free-country-flags_58: 1516905559
+      58-free-country-flags_59: -1459970618
+      58-free-country-flags_6: 611710284
+      58-free-country-flags_60: 256141069
+      58-free-country-flags_61: 2068538327
+      58-free-country-flags_62: -1578631441
+      58-free-country-flags_63: 2105035170
+      58-free-country-flags_64: 253031165
+      58-free-country-flags_65: -894192942
+      58-free-country-flags_66: -1242389420
+      58-free-country-flags_67: -186596700
+      58-free-country-flags_7: -172402571
+      58-free-country-flags_8: 1214098403
+      58-free-country-flags_9: 1322758678
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
